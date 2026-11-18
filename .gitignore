@@ -56,8 +56,6 @@ coverage/
 *.xcarchive/
 
 # Local secrets and credentials; examples must contain placeholders only
-.env
-.env.*
 !.env.example
 !.env.*.example
 *.env
@@ -91,3 +89,5 @@ local.properties
 
 # SDK repair evidence stays on disk, outside version control
 /sdk-repair-backups/
+config.bat
+node_modules
